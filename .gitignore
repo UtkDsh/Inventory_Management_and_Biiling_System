@@ -1,0 +1,19 @@
+# ===== FRONTEND (React / Vite) =====
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+
+# ===== BACKEND (Spring Boot) =====
+backend/target/
+backend/.mvn/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# ===== LOGS =====
+*.log
+
+# ===== OS FILES =====
+.DS_Store
+Thumbs.db
